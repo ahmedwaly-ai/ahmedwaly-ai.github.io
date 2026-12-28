@@ -1,280 +1,141 @@
 [
   {
-    "id": "skills",
-    "slug": "skills",
-    "name": "مهارات كلود",
-    "shortName": "المهارات",
-    "description": "مهارات تركّبها ويشتغل معاك صح.",
-    "colorBase": "#C2500A",
-    "colorLight": "#FF9A3D",
-    "colorEdge": "#8F3905",
-    "shadowRgb": "143, 57, 5",
-    "tiltDesktop": -6,
-    "tiltMobile": -4,
-    "offsetDesktop": 28,
-    "icon": "wrench",
-    "modelReady": true,
-    "mainLayer": {
-      "name": "toolbox",
-      "src640": "./assets/models/skills/toolbox-640.webp",
-      "src320": "./assets/models/skills/toolbox-320.webp",
-      "w": 545,
-      "h": 640,
-      "alt": "صندوق أدوات برتقالي مفتوح فيه قطعة بازل"
-    },
-    "modelLayers": [
-      {
-        "name": "toolbox",
-        "role": "main",
-        "src640": "./assets/models/skills/toolbox-640.webp",
-        "src320": "./assets/models/skills/toolbox-320.webp",
-        "w": 545,
-        "h": 640,
-        "depth": 6,
-        "alt": "صندوق أدوات برتقالي مفتوح فيه قطعة بازل"
-      },
-      {
-        "name": "gear",
-        "role": "accent-a",
-        "src640": "./assets/models/skills/gear-640.webp",
-        "src320": "./assets/models/skills/gear-320.webp",
-        "w": 628,
-        "h": 640,
-        "depth": 13,
-        "alt": ""
-      },
-      {
-        "name": "sparkle",
-        "role": "accent-b",
-        "src640": "./assets/models/skills/sparkle-640.webp",
-        "src320": "./assets/models/skills/sparkle-320.webp",
-        "w": 612,
-        "h": 640,
-        "depth": 18,
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "id": "prompts",
-    "slug": "prompts",
-    "name": "برومبتات جاهزة",
-    "shortName": "برومبتات",
-    "description": "انسخ والصق وخد النتيجة.",
-    "colorBase": "#1F5FD6",
-    "colorLight": "#4FA3FF",
-    "colorEdge": "#17459B",
-    "shadowRgb": "23, 69, 155",
-    "tiltDesktop": 4,
-    "tiltMobile": 3.5,
-    "offsetDesktop": -28,
-    "icon": "message-square-text",
-    "modelReady": true,
-    "mainLayer": {
-      "name": "bubble",
-      "src640": "./assets/models/prompts/bubble-640.webp",
-      "src320": "./assets/models/prompts/bubble-320.webp",
-      "w": 640,
-      "h": 571,
-      "alt": "فقاعة محادثة زرقا مجسّمة"
-    },
-    "modelLayers": [
-      {
-        "name": "bubble",
-        "role": "main",
-        "src640": "./assets/models/prompts/bubble-640.webp",
-        "src320": "./assets/models/prompts/bubble-320.webp",
-        "w": 640,
-        "h": 571,
-        "depth": 6,
-        "alt": "فقاعة محادثة زرقا مجسّمة"
-      },
-      {
-        "name": "plane",
-        "role": "accent-a",
-        "src640": "./assets/models/prompts/plane-640.webp",
-        "src320": "./assets/models/prompts/plane-320.webp",
-        "w": 466,
-        "h": 407,
-        "depth": 15,
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "id": "script",
-    "slug": "script",
-    "name": "كتابة اسكريبت",
-    "shortName": "اسكريبت",
-    "description": "من الفكرة للكلام الجاهز.",
-    "colorBase": "#6D3FC0",
-    "colorLight": "#A57BF0",
-    "colorEdge": "#4D2A8C",
-    "shadowRgb": "77, 42, 140",
-    "tiltDesktop": -5,
-    "tiltMobile": -4,
-    "offsetDesktop": 28,
-    "icon": "pen-tool",
-    "modelReady": true,
-    "mainLayer": {
-      "name": "notebook",
-      "src640": "./assets/models/script/notebook-640.webp",
-      "src320": "./assets/models/script/notebook-320.webp",
-      "w": 640,
-      "h": 462,
-      "alt": "نوت بوك مفتوح بغلاف برتقالي وصفحات بخطوط بنفسجي"
-    },
-    "modelLayers": [
-      {
-        "name": "notebook",
-        "role": "main",
-        "src640": "./assets/models/script/notebook-640.webp",
-        "src320": "./assets/models/script/notebook-320.webp",
-        "w": 640,
-        "h": 462,
-        "depth": 6,
-        "alt": "نوت بوك مفتوح بغلاف برتقالي"
-      },
-      {
-        "name": "pencil",
-        "role": "accent-a",
-        "src640": "./assets/models/script/pencil-640.webp",
-        "src320": "./assets/models/script/pencil-320.webp",
-        "w": 310,
-        "h": 574,
-        "depth": 14,
-        "alt": ""
-      },
-      {
-        "name": "bookmark",
-        "role": "accent-b",
-        "src640": "./assets/models/script/bookmark-640.webp",
-        "src320": "./assets/models/script/bookmark-320.webp",
-        "w": 296,
-        "h": 530,
-        "depth": 17,
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "id": "images",
-    "slug": "images",
-    "name": "صور وإضاءة",
-    "shortName": "صور",
-    "description": "لقطات شكلها سينما.",
+    "id": "design",
+    "slug": "design",
+    "name": "التصميم والفيديو",
+    "shortName": "تصميم",
+    "description": "صور وإضاءة وتصميم وموشن.",
+    "groups": [
+      "الصور والإضاءة",
+      "التصميم",
+      "الفيديو والموشن"
+    ],
     "colorBase": "#BE2E76",
     "colorLight": "#FF7FB3",
     "colorEdge": "#8A1F55",
     "shadowRgb": "138, 31, 85",
-    "tiltDesktop": 6,
-    "tiltMobile": 4,
-    "offsetDesktop": -28,
-    "icon": "camera",
-    "modelReady": true,
-    "mainLayer": {
-      "name": "camera",
-      "src640": "./assets/models/images/camera-640.webp",
-      "src320": "./assets/models/images/camera-320.webp",
-      "w": 640,
-      "h": 540,
-      "alt": "كاميرا مجسّمة بعدسة غامقة"
-    },
-    "modelLayers": [
-      {
-        "name": "camera",
-        "role": "main",
-        "src640": "./assets/models/images/camera-640.webp",
-        "src320": "./assets/models/images/camera-320.webp",
-        "w": 640,
-        "h": 540,
-        "depth": 6,
-        "alt": "كاميرا مجسّمة بعدسة غامقة"
-      },
-      {
-        "name": "softbox",
-        "role": "accent-a",
-        "src640": "./assets/models/images/softbox-640.webp",
-        "src320": "./assets/models/images/softbox-320.webp",
-        "w": 395,
-        "h": 528,
-        "depth": 14,
-        "alt": ""
-      },
-      {
-        "name": "frame",
-        "role": "accent-b",
-        "src640": "./assets/models/images/frame-640.webp",
-        "src320": "./assets/models/images/frame-320.webp",
-        "w": 438,
-        "h": 450,
-        "depth": 18,
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "id": "video",
-    "slug": "video",
-    "name": "فيديو وموشن",
-    "shortName": "فيديو",
-    "description": "حركة تخلي الفيديو يعيش.",
-    "colorBase": "#0A74A3",
-    "colorLight": "#2CC3EE",
-    "colorEdge": "#075475",
-    "shadowRgb": "7, 84, 117",
-    "tiltDesktop": -4,
-    "tiltMobile": -3.5,
+    "tiltDesktop": -5,
+    "tiltMobile": -4,
     "offsetDesktop": 28,
-    "icon": "clapperboard",
+    "icon": "aperture",
     "modelReady": true,
     "mainLayer": {
-      "name": "clapperboard",
-      "src640": "./assets/models/video/clapperboard-640.webp",
-      "src320": "./assets/models/video/clapperboard-320.webp",
-      "w": 606,
+      "name": "design",
+      "src640": "./assets/models/sections/design-640.webp",
+      "src320": "./assets/models/sections/design-320.webp",
+      "w": 640,
       "h": 640,
-      "alt": "كلاكيت تصوير سماوي مجسّم"
+      "alt": "أيقونة عدسة كاميرا"
     },
     "modelLayers": [
       {
-        "name": "clapperboard",
+        "name": "design",
         "role": "main",
-        "src640": "./assets/models/video/clapperboard-640.webp",
-        "src320": "./assets/models/video/clapperboard-320.webp",
-        "w": 606,
+        "src640": "./assets/models/sections/design-640.webp",
+        "src320": "./assets/models/sections/design-320.webp",
+        "w": 640,
         "h": 640,
         "depth": 6,
-        "alt": "كلاكيت تصوير سماوي مجسّم"
-      },
-      {
-        "name": "film-strip",
-        "role": "accent-a",
-        "src640": "./assets/models/video/film-strip-640.webp",
-        "src320": "./assets/models/video/film-strip-320.webp",
-        "w": 388,
-        "h": 407,
-        "depth": 13,
-        "alt": ""
-      },
-      {
-        "name": "play-tile",
-        "role": "accent-b",
-        "src640": "./assets/models/video/play-tile-640.webp",
-        "src320": "./assets/models/video/play-tile-320.webp",
-        "w": 383,
-        "h": 410,
-        "depth": 17,
-        "alt": ""
+        "alt": "أيقونة عدسة كاميرا"
       }
-    ]
+    ],
+    "isEmpty": false
   },
   {
-    "id": "agents",
-    "slug": "agents",
-    "name": "أتمتة ووكلاء",
-    "shortName": "أتمتة",
-    "description": "شغل بيمشي لوحده.",
+    "id": "writing",
+    "slug": "writing",
+    "name": "كتابة المحتوى",
+    "shortName": "كتابة",
+    "description": "من الفكرة للنص الجاهز للنشر.",
+    "groups": [
+      "الأفكار",
+      "الاسكريبت",
+      "المنشورات"
+    ],
+    "colorBase": "#6D3FC0",
+    "colorLight": "#A57BF0",
+    "colorEdge": "#4D2A8C",
+    "shadowRgb": "77, 42, 140",
+    "tiltDesktop": 4,
+    "tiltMobile": 4,
+    "offsetDesktop": -28,
+    "icon": "pen-tool",
+    "modelReady": true,
+    "mainLayer": {
+      "name": "writing",
+      "src640": "./assets/models/sections/writing-640.webp",
+      "src320": "./assets/models/sections/writing-320.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "أيقونة سن قلم حبر"
+    },
+    "modelLayers": [
+      {
+        "name": "writing",
+        "role": "main",
+        "src640": "./assets/models/sections/writing-640.webp",
+        "src320": "./assets/models/sections/writing-320.webp",
+        "w": 640,
+        "h": 640,
+        "depth": 6,
+        "alt": "أيقونة سن قلم حبر"
+      }
+    ],
+    "isEmpty": false
+  },
+  {
+    "id": "business",
+    "slug": "business",
+    "name": "إدارة الأعمال",
+    "shortName": "أعمال",
+    "description": "تسويق ومالية وتنظيم لشغلك اليومي.",
+    "groups": [
+      "التسويق والمبيعات",
+      "المالية والعقود",
+      "البحث والتنظيم"
+    ],
+    "colorBase": "#C2500A",
+    "colorLight": "#FF9A3D",
+    "colorEdge": "#8F3905",
+    "shadowRgb": "143, 57, 5",
+    "tiltDesktop": -4,
+    "tiltMobile": -4,
+    "offsetDesktop": 28,
+    "icon": "chart",
+    "modelReady": true,
+    "mainLayer": {
+      "name": "business",
+      "src640": "./assets/models/sections/business-640.webp",
+      "src320": "./assets/models/sections/business-320.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "أيقونة رسم بياني صاعد"
+    },
+    "modelLayers": [
+      {
+        "name": "business",
+        "role": "main",
+        "src640": "./assets/models/sections/business-640.webp",
+        "src320": "./assets/models/sections/business-320.webp",
+        "w": 640,
+        "h": 640,
+        "depth": 6,
+        "alt": "أيقونة رسم بياني صاعد"
+      }
+    ],
+    "isEmpty": false
+  },
+  {
+    "id": "code",
+    "slug": "code",
+    "name": "البرمجة",
+    "shortName": "برمجة",
+    "description": "مواقع وتطبيقات وأدوات للكود.",
+    "groups": [
+      "المواقع والتطبيقات",
+      "أدوات البرمجة",
+      "المراجعة والاختبار"
+    ],
     "colorBase": "#17794B",
     "colorLight": "#43CF8C",
     "colorEdge": "#0F5534",
@@ -282,27 +143,108 @@
     "tiltDesktop": 5,
     "tiltMobile": 4,
     "offsetDesktop": -28,
-    "icon": "bot",
+    "icon": "code",
     "modelReady": true,
     "mainLayer": {
-      "name": "robot",
-      "src640": "./assets/models/agents/robot-640.webp",
-      "src320": "./assets/models/agents/robot-320.webp",
-      "w": 623,
+      "name": "code",
+      "src640": "./assets/models/sections/code-640.webp",
+      "src320": "./assets/models/sections/code-320.webp",
+      "w": 640,
       "h": 640,
-      "alt": "رأس روبوت أخضر ودود مجسّم"
+      "alt": "أيقونة أقواس كود"
     },
     "modelLayers": [
       {
-        "name": "robot",
+        "name": "code",
         "role": "main",
-        "src640": "./assets/models/agents/robot-640.webp",
-        "src320": "./assets/models/agents/robot-320.webp",
-        "w": 623,
+        "src640": "./assets/models/sections/code-640.webp",
+        "src320": "./assets/models/sections/code-320.webp",
+        "w": 640,
         "h": 640,
         "depth": 6,
-        "alt": "رأس روبوت أخضر ودود مجسّم"
+        "alt": "أيقونة أقواس كود"
       }
-    ]
+    ],
+    "isEmpty": true
+  },
+  {
+    "id": "automation",
+    "slug": "automation",
+    "name": "الأتمتة",
+    "shortName": "أتمتة",
+    "description": "وكلاء وبوتات وربط أدوات بيشتغلوا لوحدهم.",
+    "groups": [
+      "الوكلاء والبوتات",
+      "ربط الأدوات",
+      "التشغيل والمتابعة"
+    ],
+    "colorBase": "#0E7780",
+    "colorLight": "#3CCFD6",
+    "colorEdge": "#0A545B",
+    "shadowRgb": "10, 84, 91",
+    "tiltDesktop": -4,
+    "tiltMobile": -4,
+    "offsetDesktop": 28,
+    "icon": "workflow",
+    "modelReady": true,
+    "mainLayer": {
+      "name": "automation",
+      "src640": "./assets/models/sections/automation-640.webp",
+      "src320": "./assets/models/sections/automation-320.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "أيقونة خطوات عمل متوصلة ببعض"
+    },
+    "modelLayers": [
+      {
+        "name": "automation",
+        "role": "main",
+        "src640": "./assets/models/sections/automation-640.webp",
+        "src320": "./assets/models/sections/automation-320.webp",
+        "w": 640,
+        "h": 640,
+        "depth": 6,
+        "alt": "أيقونة خطوات عمل متوصلة ببعض"
+      }
+    ],
+    "isEmpty": true
+  },
+  {
+    "id": "prompts",
+    "slug": "prompts",
+    "name": "برومبتات جاهزة",
+    "shortName": "برومبتات",
+    "description": "برومبتات جاهزة جوه كل مهارة، نزّلها وانسخ منها.",
+    "groups": [],
+    "colorBase": "#1F5FD6",
+    "colorLight": "#4FA3FF",
+    "colorEdge": "#17459B",
+    "shadowRgb": "23, 69, 155",
+    "tiltDesktop": 4,
+    "tiltMobile": 4,
+    "offsetDesktop": -28,
+    "icon": "message-square-text",
+    "modelReady": true,
+    "mainLayer": {
+      "name": "prompts",
+      "src640": "./assets/models/sections/prompts-640.webp",
+      "src320": "./assets/models/sections/prompts-320.webp",
+      "w": 640,
+      "h": 640,
+      "alt": "أيقونة فقاعة محادثة"
+    },
+    "modelLayers": [
+      {
+        "name": "prompts",
+        "role": "main",
+        "src640": "./assets/models/sections/prompts-640.webp",
+        "src320": "./assets/models/sections/prompts-320.webp",
+        "w": 640,
+        "h": 640,
+        "depth": 6,
+        "alt": "أيقونة فقاعة محادثة"
+      }
+    ],
+    "isEmpty": false
   }
 ]

@@ -224,12 +224,12 @@
         launchConfetti(giftBtn);
 
         const label = giftBtn.querySelector('.gift-cta-text');
-        if (label) label.textContent = 'نزلت، بالهنا!';
+        if (label) label.textContent = 'بدأ التحميل';
         giftBtn.classList.add('is-done');
 
         // Post-download gentle follow sheet after 900ms (never blocks download!)
         if (followSheet && canAutoShowFollowSheet()) {
-          setTimeout(() => followSheet.open('المهارة نزلت!'), 900);
+          setTimeout(() => followSheet.open('بدأ التحميل'), 900);
         }
       });
     }
@@ -249,11 +249,11 @@
           }
           launchConfetti(copyBtn);
           const label = copyBtn.querySelector('.gift-cta-text');
-          if (label) label.textContent = 'البرومت اتنسخ!';
+          if (label) label.textContent = 'تم نسخ البرومبت';
           copyBtn.classList.add('is-done');
-          toast('البرومت اتنسخ!');
+          toast('تم نسخ البرومبت');
           if (followSheet && canAutoShowFollowSheet()) {
-            setTimeout(() => followSheet.open('البرومت اتنسخ!'), 900);
+            setTimeout(() => followSheet.open('تم نسخ البرومبت'), 900);
           }
         } catch {
           play('error');
