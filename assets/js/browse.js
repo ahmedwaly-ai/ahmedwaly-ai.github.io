@@ -38,10 +38,10 @@
 
   function formatCount(n) {
     if (n === 0) return 'ما فيش نتايج';
-    if (n === 1) return 'هدية واحدة';
-    if (n === 2) return 'هديتين';
-    if (n >= 3 && n <= 10) return `${n} هدايا`;
-    return `${n} هدية`;
+    if (n === 1) return 'مهارة واحدة';
+    if (n === 2) return 'مهارتين';
+    if (n >= 3 && n <= 10) return `${n} مهارات`;
+    return `${n} مهارة`;
   }
 
   function play(name) {

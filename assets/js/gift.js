@@ -229,7 +229,7 @@
 
         // Post-download gentle follow sheet after 900ms (never blocks download!)
         if (followSheet && canAutoShowFollowSheet()) {
-          setTimeout(() => followSheet.open('الهدية نزلت!'), 900);
+          setTimeout(() => followSheet.open('المهارة نزلت!'), 900);
         }
       });
     }
