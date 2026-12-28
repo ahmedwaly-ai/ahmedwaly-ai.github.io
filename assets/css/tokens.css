@@ -1,0 +1,68 @@
+/* =====================================================================
+   Ahmed Waly - AI Gifts Hub | Design Tokens
+   Minimum font size everywhere >= 12px. Section pill = 13px.
+   ===================================================================== */
+:root {
+  --bg-a: #EEF2FF;
+  --bg-b: #E9E6FB;
+  --ink: #2A1B5E;
+  --ink-muted: #5A5480;
+  --surface: #FFFFFF;
+  --footer-bg: #1E1247;
+  --cta-bg: #FFB020;
+  --cta-edge: #C98200;
+  --cta-ink: #1E1247;
+
+  /* Section Colors */
+  --s-skills-base: #C2500A;
+  --s-skills-light: #FF9A3D;
+  --s-skills-edge: #8F3905;
+
+  --s-prompts-base: #1F5FD6;
+  --s-prompts-light: #4FA3FF;
+  --s-prompts-edge: #17459B;
+
+  --s-script-base: #6D3FC0;
+  --s-script-light: #A57BF0;
+  --s-script-edge: #4D2A8C;
+
+  --s-images-base: #BE2E76;
+  --s-images-light: #FF7FB3;
+  --s-images-edge: #8A1F55;
+
+  --s-video-base: #0A74A3;
+  --s-video-light: #2CC3EE;
+  --s-video-edge: #075475;
+
+  --s-agents-base: #17794B;
+  --s-agents-light: #43CF8C;
+  --s-agents-edge: #0F5534;
+
+  /* Typography */
+  --font-display: 'Alexandria', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+
+  /* Slab Extrusion */
+  --slab-radius: 28px;
+  --slab-dx: -6px;
+  --slab-dy: 9px;
+  --slab-press-dx: -4px;
+  --slab-press-dy: 6px;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1.35, 0.36, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --press-ms: 90ms;
+  --spring-ms: 420ms;
+
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --container-max: 1220px;
+}
+
+@media (min-width: 960px) {
+  :root {
+    --slab-radius: 36px;
+    --slab-dx: -10px;
+    --slab-dy: 14px;
+  }
+}
